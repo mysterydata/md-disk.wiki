@@ -1,1 +1,1 @@
-Welcome to the md-disk wiki!
+This repo is for alphagnu.com
